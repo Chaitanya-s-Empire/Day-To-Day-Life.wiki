@@ -65,6 +65,3 @@ Modify GitHub repository URLs to access hidden features like **live previews, re
 - Click on the example links to see the real-time effect.
 
 ---
-
-### 🚀 Want More GitHub Tricks?
-Check out the **[GitHub Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet)** for even more hidden features! 🔥
